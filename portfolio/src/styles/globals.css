@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+/* ── Design tokens ── */
+:root {
+  --stickman-stroke: #1F2937;
+  --stickman-hat:    #3B82F6;
+  --notebook-bg:     #FDFDFD;
+  --notebook-line:   rgba(219, 234, 254, 0.5);   /* blue-100/50  */
+  --notebook-margin: rgba(252, 165, 165, 0.5);   /* red-300/50   */
+  --notebook-hole:   #e2e8f0;
+  --section-base:    #ffffff;
+  --section-alt:     #f8fafc;
+}
+
+.dark {
+  --stickman-stroke: #94a3b8;   /* slate-400  */
+  --stickman-hat:    #60a5fa;   /* blue-400   */
+  --notebook-bg:     #1e293b;   /* slate-800  */
+  --notebook-line:   rgba(148, 163, 184, 0.10);
+  --notebook-margin: rgba(248, 113, 113, 0.20);
+  --notebook-hole:   #334155;
+  --section-base:    #0f172a;   /* slate-900  */
+  --section-alt:     #1e293b;   /* slate-800  */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased;
+    background-color: var(--section-base);
+    color: #1e293b;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .dark body {
+    color: #e2e8f0;
+  }
+
+  ::selection {
+    @apply bg-blue-500/20 text-blue-700;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--section-alt);
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-slate-600 rounded-full hover:bg-gray-400 dark:hover:bg-slate-500 transition-colors;
+}
+
+/* Smooth internal scrolling for sections */
+section {
+  @apply overflow-hidden;
+}
+
+/* Projects section needs overflow visible for the stickman sign */
+#projects {
+  overflow: visible !important;
+}
+
+/* ── Critical Animations (replace Framer Motion for initial load) ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInBottom {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-in {
+  animation-fill-mode: forwards;
+}
+
+.fade-in {
+  animation-name: fadeIn;
+}
+
+.slide-in-from-left-4 {
+  animation-name: slideInLeft;
+}
+
+.slide-in-from-bottom-2 {
+  animation-name: slideInBottom;
+}
+
+.duration-700 { animation-duration: 700ms; }
+.duration-1000 { animation-duration: 1000ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-700 { animation-delay: 700ms; }
+.fill-mode-forwards { animation-fill-mode: forwards; }
+
+/* ── Stability Utilities ── */
+.contain-layout {
+  contain: layout;
+}
+
+.min-h-hero-desc {
+  min-height: 220px;
+}
+
+@media (min-width: 640px) {
+  .min-h-hero-desc { min-height: 160px; }
+}
+
+@media (min-width: 1024px) {
+  .min-h-hero-desc { min-height: 120px; }
+}

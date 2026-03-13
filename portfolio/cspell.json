@@ -1,0 +1,28 @@
+{
+  "version": "0.2",
+  "ignorePaths": ["node_modules/**", "dist/**", ".git/**"],
+  "words": [
+    "Renato", "Garrido", "Cristian", "RENATO",
+    "elnetuk", "ogdpov", "Nodedotjs", "vitejs", "vite", "zstd", "KHTML", "Wbus", "referer",
+    "perfil",
+    "Inicio", "Sobre", "Habilidades", "Proyectos", "Contacto",
+    "Convierto", "espontáneas", "experiencias", "digitales", "fluidas",
+    "apasiona", "diseño", "intuitivo", "adapto", "cualquier", "reto",
+    "técnico", "navegación", "siempre", "fácil", "nunca", "rompecabezas",
+    "proyectos", "Contáctame", "Desarrollador",
+    "llamo", "empezando", "código", "terminando", "experiencia", "usuario",
+    "camino", "programación", "comenzó", "tercero", "medio", "cuando",
+    "inscribí", "programa", "vocacional",
+    "podía", "lograr", "simplemente", "pensando", "escribiendo",
+    "dejó", "palabras", "Desde", "momento", "quería", "dedicar", "tiempo",
+    "aprender", "crear",
+    "Caja", "Herramientas", "Estas", "habilidades",
+    "Código", "Hablemos", "proyecto",
+    "Escríbeme", "Llámame", "Ubicación",
+    "Nombre", "Correo", "Mensaje", "Enviar", "mensaje", "Enviando",
+    "enviado", "responderé", "salió", "Inténtalo", "nuevo", "escríbeme", "directamente",
+    "derechos", "reservados",
+    "Cambiar", "inglés",
+    "Soy", "soy", "llamo"
+  ]
+}
