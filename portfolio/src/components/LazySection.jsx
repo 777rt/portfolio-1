@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 
-const LazySection = ({ children, minHeight = '100vh' }) => {
+const LazySection = ({ children, minHeight = '100vh', id }) => {
   const [isVisible, setIsVisible] = useState(false);
   const ref = useRef(null);
 
@@ -23,7 +23,7 @@ const LazySection = ({ children, minHeight = '100vh' }) => {
   }, []);
 
   return (
-    <div ref={ref} style={{ minHeight, contain: 'layout' }}>
+    <div ref={ref} id={id} style={{ minHeight, contain: 'layout' }}>
       {isVisible ? children : null}
     </div>
   );

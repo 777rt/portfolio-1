@@ -26,25 +26,25 @@ function App() {
             <main>
               <Hero />
               
-              <LazySection minHeight="600px">
+              <LazySection id="about" minHeight="600px">
                 <Suspense fallback={<div className="h-[600px] w-full" />}>
                   <About />
                 </Suspense>
               </LazySection>
               
-              <LazySection minHeight="60vh">
+              <LazySection id="skills" minHeight="60vh">
                 <Suspense fallback={<div className="h-[60vh] w-full" />}>
                   <Skills />
                 </Suspense>
               </LazySection>
               
-              <LazySection minHeight="100vh">
+              <LazySection id="projects" minHeight="100vh">
                 <Suspense fallback={<div className="h-screen w-full" />}>
                   <Projects />
                 </Suspense>
               </LazySection>
               
-              <LazySection minHeight="50vh">
+              <LazySection id="contact" minHeight="50vh">
                 <Suspense fallback={<div className="h-[50vh] w-full" />}>
                   <Contact />
                   <Footer />

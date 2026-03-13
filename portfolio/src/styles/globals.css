@@ -60,6 +60,10 @@
 }
 
 /* Smooth internal scrolling for sections */
+section, [id] {
+  scroll-margin-top: 100px;
+}
+
 section {
   @apply overflow-hidden;
 }

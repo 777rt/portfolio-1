@@ -50,7 +50,7 @@ const About = () => {
   }, [isInView, bodyBobControls]);
 
   return (
-    <section id="about" className="py-24 relative bg-gray-50 dark:bg-slate-800/50 overflow-visible transition-colors duration-300">
+    <section className="py-24 relative bg-gray-50 dark:bg-slate-800/50 overflow-visible transition-colors duration-300">
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

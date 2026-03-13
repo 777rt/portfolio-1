@@ -49,7 +49,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 relative bg-white dark:bg-slate-900 transition-colors duration-300">
+    <section className="py-24 relative bg-white dark:bg-slate-900 transition-colors duration-300">
       <div className="container mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

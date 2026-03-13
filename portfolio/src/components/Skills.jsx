@@ -160,7 +160,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-24 bg-white dark:bg-slate-900 overflow-visible transition-colors duration-300" ref={sectionRef}>
+    <section className="py-24 bg-white dark:bg-slate-900 overflow-visible transition-colors duration-300" ref={sectionRef}>
       <div className="container mx-auto px-6">
 
         <motion.div

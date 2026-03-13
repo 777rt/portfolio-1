@@ -16,7 +16,7 @@ const Projects = () => {
   const project = projects[0];
 
   return (
-    <section id="projects" className="py-24 bg-gray-50 dark:bg-slate-800/50 transition-colors duration-300 overflow-visible relative">
+    <section className="py-24 bg-gray-50 dark:bg-slate-800/50 transition-colors duration-300 overflow-visible relative">
       <div className="container mx-auto px-6 max-w-5xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
