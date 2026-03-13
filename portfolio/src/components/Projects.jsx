@@ -74,11 +74,13 @@ const Projects = () => {
       </div>
 
       {/* Case Study Modal */}
-      <Suspense fallback={null}>
+      <AnimatePresence>
         {selectedProject && (
-          <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
+          <Suspense fallback={null}>
+            <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
+          </Suspense>
         )}
-      </Suspense>
+      </AnimatePresence>
     </section>
   );
 };

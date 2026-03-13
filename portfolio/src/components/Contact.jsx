@@ -71,33 +71,33 @@ const Contact = () => {
             viewport={{ once: true }}
             className="space-y-8"
           >
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">{t.contact.subtitle}</h3>
+            <h3 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white mb-6">{t.contact.subtitle}</h3>
             <div className="space-y-6">
-              <div className="flex items-center space-x-6">
-                <div className="w-14 h-14 bg-blue-50 dark:bg-blue-900/30 rounded-2xl flex items-center justify-center text-blue-600 text-2xl border border-blue-100/50 dark:border-blue-800/50">
+              <div className="flex items-center space-x-4 md:space-x-6">
+                <div className="w-12 h-12 md:w-14 md:h-14 shrink-0 bg-blue-50 dark:bg-blue-900/30 rounded-2xl flex items-center justify-center text-blue-600 text-xl md:text-2xl border border-blue-100/50 dark:border-blue-800/50">
                   <HiMail />
                 </div>
-                <div>
-                  <p className="text-gray-500 dark:text-slate-400 text-sm font-medium">{t.contact.email_label}</p>
-                  <p className="text-gray-900 dark:text-white font-bold text-lg">renatoantonio.sc10@gmail.com</p>
+                <div className="min-w-0">
+                  <p className="text-gray-500 dark:text-slate-400 text-xs md:text-sm font-medium">{t.contact.email_label}</p>
+                  <p className="text-gray-900 dark:text-white font-bold text-base md:text-lg break-all">{t.contact.email_label === 'Email me at' ? 'renatoantonio.sc10@gmail.com' : 'renatoantonio.sc10@gmail.com'}</p>
                 </div>
               </div>
-              <div className="flex items-center space-x-6">
-                <div className="w-14 h-14 bg-gray-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center text-gray-600 dark:text-slate-400 text-2xl border border-gray-100 dark:border-slate-700">
+              <div className="flex items-center space-x-4 md:space-x-6">
+                <div className="w-12 h-12 md:w-14 md:h-14 shrink-0 bg-gray-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center text-gray-600 dark:text-slate-400 text-xl md:text-2xl border border-gray-100 dark:border-slate-700">
                   <HiPhone />
                 </div>
                 <div>
-                  <p className="text-gray-500 dark:text-slate-400 text-sm font-medium">{t.contact.phone_label}</p>
-                  <p className="text-gray-900 dark:text-white font-bold text-lg">+56 9 8899 3147</p>
+                  <p className="text-gray-500 dark:text-slate-400 text-xs md:text-sm font-medium">{t.contact.phone_label}</p>
+                  <p className="text-gray-900 dark:text-white font-bold text-base md:text-lg">+56 9 8899 3147</p>
                 </div>
               </div>
-              <div className="flex items-center space-x-6">
-                <div className="w-14 h-14 bg-gray-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center text-gray-600 dark:text-slate-400 text-2xl border border-gray-100 dark:border-slate-700">
+              <div className="flex items-center space-x-4 md:space-x-6">
+                <div className="w-12 h-12 md:w-14 md:h-14 shrink-0 bg-gray-50 dark:bg-slate-800 rounded-2xl flex items-center justify-center text-gray-600 dark:text-slate-400 text-xl md:text-2xl border border-gray-100 dark:border-slate-700">
                   <HiLocationMarker />
                 </div>
                 <div>
-                  <p className="text-gray-500 dark:text-slate-400 text-sm font-medium">{t.contact.location_label}</p>
-                  <p className="text-gray-900 dark:text-white font-bold text-lg">{t.contact.location}</p>
+                  <p className="text-gray-500 dark:text-slate-400 text-xs md:text-sm font-medium">{t.contact.location_label}</p>
+                  <p className="text-gray-900 dark:text-white font-bold text-base md:text-lg">{t.contact.location}</p>
                 </div>
               </div>
             </div>
@@ -110,7 +110,7 @@ const Contact = () => {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="space-y-5 p-8 bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-3xl"
+            className="space-y-5 p-6 md:p-8 bg-gray-50 dark:bg-slate-800 border border-gray-200 dark:border-slate-700 rounded-3xl"
           >
             <div>
               <input
