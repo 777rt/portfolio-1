@@ -75,20 +75,20 @@ const Hero = () => {
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gray-50/50 dark:bg-slate-800/30 rounded-full blur-[100px] -z-10 -translate-x-1/4 translate-y-1/4"></div>
 
       <div className="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-        <div className="flex flex-col space-y-8 animate-in fade-in slide-in-from-left-4 duration-700 ease-out">
+        <div className="flex flex-col space-y-5 md:space-y-8 animate-in fade-in slide-in-from-left-4 duration-700 ease-out">
           <div className="space-y-4">
             {/* Extremely stable container for H1 to avoid CLS */}
             <div className="min-h-[180px] sm:min-h-[140px] md:min-h-[120px] lg:min-h-[110px] flex items-start overflow-hidden">
               <h1 className="text-6xl md:text-7xl font-extrabold text-gray-900 dark:text-white leading-tight">
-                <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-indigo-600 relative inline-block min-w-[200px]">
-                  {text || t.hero.roles[0]}
+                <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-indigo-600 relative">
+                  {text}
                 </span>
-                <span className="inline-block w-1.5 md:w-2 h-[0.9em] bg-indigo-600 ml-3 align-middle rounded-sm animate-pulse" />
+                <span className="inline-block w-1.5 md:w-2 h-[0.85em] bg-indigo-600 ml-1 align-middle rounded-sm animate-pulse shrink-0 translate-y-[-0.05em]" />
               </h1>
             </div>
             
             {/* Fixed-height container for description to eliminate CLS (0.208 fix) */}
-            <div className="min-h-[220px] sm:min-h-[160px] md:min-h-[140px] lg:min-h-[120px] opacity-0 animate-in fade-in fill-mode-forwards duration-1000 delay-300">
+            <div className="min-h-[130px] sm:min-h-[160px] md:min-h-[140px] lg:min-h-[120px] opacity-0 animate-in fade-in fill-mode-forwards duration-1000 delay-300">
               <p className="text-gray-600 dark:text-slate-400 text-lg md:text-xl max-w-lg leading-relaxed font-medium">
                 {t.hero.description}
               </p>
